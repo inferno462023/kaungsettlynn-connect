@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light-glass">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaung Sett Lynn | Connect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <main class="bento-shell">
+        <!-- LEFT SIDE: Profile Header + Platform List + Extra Quick Info -->
+        <section class="left-panel">
+            <div>
+                <div class="brand-header">
+                    <div class="main-avatar-box">
+                        <img src="profile.png" alt="Kaung Sett Lynn">
+                        <span class="online-dot" title="Online"></span>
+                    </div>
+                    <div class="brand-title-group">
+                        <h1>Kaung Sett Lynn</h1>
+                        <p>You Can Contact me</p>
+                    </div>
+                    <button class="theme-toggle-btn" id="themeToggle" title="Switch Theme">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </button>
+                </div>
+
+                <div class="platform-list">
+                    <button class="platform-btn active" data-platform="facebook">
+                        <div class="icon-box fb-soft"><i class="fa-brands fa-facebook"></i></div>
+                        <div class="btn-text">
+                            <strong>Facebook</strong>
+                            <span>Personal Profile & Updates</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+
+                    <button class="platform-btn" data-platform="tiktok">
+                        <div class="icon-box tt-soft"><i class="fa-brands fa-tiktok"></i></div>
+                        <div class="btn-text">
+                            <strong>TikTok</strong>
+                            <span>@inferno_exit • Gaming & Clips</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+
+                    <button class="platform-btn" data-platform="viber">
+                        <div class="icon-box vb-soft"><i class="fa-brands fa-viber"></i></div>
+                        <div class="btn-text">
+                            <strong>Viber</strong>
+                            <span>Direct Message & Call</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+
+                    <button class="platform-btn" data-platform="telegram">
+                        <div class="icon-box tg-soft"><i class="fa-brands fa-telegram"></i></div>
+                        <div class="btn-text">
+                            <strong>Telegram</strong>
+                            <span>Fast Chat & Software Files</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+
+                    <button class="platform-btn" data-platform="instagram">
+                        <div class="icon-box ig-soft"><i class="fa-brands fa-instagram"></i></div>
+                        <div class="btn-text">
+                            <strong>Instagram</strong>
+                            <span>Photos & Daily Moments</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+
+                    <button class="platform-btn" data-platform="wechat">
+                        <div class="icon-box wc-soft"><i class="fa-brands fa-weixin"></i></div>
+                        <div class="btn-text">
+                            <strong>WeChat</strong>
+                            <span>Connect via WeChat ID</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-right arrow"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Left Bottom Utility Strip (Fills left space cleanly) -->
+            <div class="left-utility-bar">
+                <div class="clock-pill">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Yangon: <strong id="yangonClock">--:--:--</strong></span>
+                </div>
+                <button class="share-page-btn" id="sharePageBtn" title="Share this page">
+                    <i class="fa-solid fa-share-nodes"></i>
+                    <span>Share Card</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- RIGHT SIDE: 3D Showcase Card + Dedicated QR Dock -->
+        <section class="right-panel">
+            <div class="showcase-card" id="showcaseCard">
+                <div class="shine-layer" id="shineLayer"></div>
+
+                <div class="showcase-banner" id="showcaseBanner">
+                    <span class="platform-pill" id="platformPill">
+                        <i class="fa-brands fa-facebook"></i> Facebook
+                    </span>
+                    <span class="tag-pill" id="platformTag">Verified Link</span>
+                </div>
+
+                <div class="showcase-content">
+                    <div class="showcase-avatar-row">
+                        <img src="profile.png" alt="Preview Avatar" class="showcase-avatar">
+                        <div class="showcase-badge" id="showcaseBadge">
+                            <i class="fa-brands fa-facebook"></i>
+                        </div>
+                    </div>
+
+                    <h2 id="showcaseName">Kaung Sett Lynn</h2>
+                    <p class="showcase-handle" id="showcaseHandle">fb.com/kaungsettlynn4623</p>
+                    <p class="showcase-bio" id="showcaseBio">
+                        Mobile Software Technician & Developer. Connect with me directly on Facebook for updates and inquiries.
+                    </p>
+
+                    <div class="showcase-meta">
+                        <div class="meta-box">
+                            <small>STATUS</small>
+                            <strong id="showcaseStatus">Active Now</strong>
+                        </div>
+                        <div class="meta-box">
+                            <small>ID / HANDLE</small>
+                            <strong id="showcaseShortId">Kaung Sett Lynn</strong>
+                        </div>
+                    </div>
+
+                    <div class="showcase-actions">
+                        <a href="https://www.facebook.com/kaungsettlynn4623" target="_blank" rel="noopener noreferrer" class="primary-visit-btn" id="showcaseLink">
+                            <span>Open Facebook Profile</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                        <button class="secondary-copy-btn" id="copyBtn" title="Copy Link / ID">
+                            <i class="fa-regular fa-copy"></i>
+                            <span>Copy</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dedicated QR & Scan Card (No empty gap) -->
+            <div class="qr-dock-card" id="qrDockCard">
+                <div class="qr-box-wrap">
+                    <div id="qrcodeCanvas"></div>
+                </div>
+                <div class="qr-dock-info">
+                    <small>QUICK SCAN QR</small>
+                    <strong id="qrCaption">Facebook • kaungsettlynn4623</strong>
+                    <p>Scan with camera to open or add directly.</p>
+                    <div class="qr-dock-btns">
+                        <button class="qr-action-btn" id="downloadQrBtn">
+                            <i class="fa-solid fa-download"></i>
+                            <span>Save QR</span>
+                        </button>
+                        <button class="qr-action-btn ghost" id="copyQrTargetBtn">
+                            <i class="fa-solid fa-link"></i>
+                            <span>Copy Target</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <footer>© KAUNG SETT LYNN • CONTACTS ME</footer>
+        </section>
+    </main>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toastBox">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastText">Copied to clipboard!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
